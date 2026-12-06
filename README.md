@@ -61,3 +61,8 @@ Exploring AI integrations for:
 Building technology with purpose.
 
 [noetral.com.br](https://noetral.com.br/)
+
+### Explore My Work
+
+- [Noetral Legal — Official Product Showcase](https://github.com/L0rdyy/noetral-legal-showcase)
+- [Noetral Technologies](https://noetral.com.br/)
